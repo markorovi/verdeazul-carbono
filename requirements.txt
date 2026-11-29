@@ -3,7 +3,7 @@ argon2-cffi-bindings==26.2.0
 asgiref==3.13.0
 certifi==2026.10.23
 cffi==2.1.1
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
 cryptography==50.0.2
 dj-database-url==3.1.2
 Django==5.2.19
