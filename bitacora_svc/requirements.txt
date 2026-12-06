@@ -2,7 +2,7 @@ certifi==2026.10.23
 cffi==2.1.1
 charset-normalizer==3.5.2
 cryptography==50.0.2
-google-api-core==2.44.0
+google-api-core==2.45.0
 google-auth==2.62.2
 google-cloud-core==2.8.0
 google-cloud-storage==3.17.1
