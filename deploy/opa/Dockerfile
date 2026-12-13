@@ -2,7 +2,7 @@
 # Se construye desde la raíz del repositorio (contexto "."), en el despliegue:
 #   docker build -f deploy/opa/Dockerfile -t <registro>/verdeazul/opa:vX.Y.Z .
 # Variante estática de la imagen oficial, con versión explícita y digest (nunca latest).
-FROM openpolicyagent/opa:1.22.4-static@sha256:12cecac5a174368f7d3f09d3a19d040ebe0c91d576e520335ae7a985a26e39d3
+FROM openpolicyagent/opa:1.23.2-static@sha256:b80fa434c2b3bc6ebe218cb5d49dc4569eaf9fa2c17f49240345c87e63983de3
 
 # Solo la política y sus datos; las pruebas Rego no viajan en la imagen.
 COPY policy/autorizacion.rego /politica/autorizacion.rego
