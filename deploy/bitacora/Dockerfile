@@ -3,7 +3,7 @@
 #   docker build -f deploy/bitacora/Dockerfile -t <registro>/verdeazul/bitacora:vX.Y.Z .
 # Solo lleva el servicio y sus dependencias: nada del negocio (sin Django, ORM ni sesiones).
 # Misma imagen base que la aplicación: versión explícita, digest y la versión de Python de las pruebas.
-FROM python:3.13.7-slim-trixie@sha256:5f55cdf0c5d9dc1a415637a5ccc4a9e18663ad203673173b8cda8f8dcacef689
+FROM python:3.15.3-slim-trixie@sha256:0f67aa500f18586fe4e9bb124c4431661e28e5254fddab76027fc8b8fc751b8a
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
